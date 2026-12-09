@@ -1,0 +1,50 @@
+[
+  {
+    "id": "junior-data-analyst",
+    "title": "Junior Data Analyst",
+    "description": "A Junior Data Analyst supports business teams by collecting, cleaning, and interpreting data to answer practical questions. In this entry-level role, you will write SQL queries, use Python and pandas to prepare datasets, and build clear Excel reports and dashboards. You will apply foundational statistics to identify patterns, check data quality, and explain findings to non-technical colleagues. The analyst documents repeatable workflows, collaborates with stakeholders to clarify requirements, and presents concise recommendations while developing skills in business intelligence tools.",
+    "skills": ["SQL", "Python", "pandas", "Excel", "statistics", "data cleaning", "data visualization", "communication"]
+  },
+  {
+    "id": "frontend-web-developer",
+    "title": "Frontend Web Developer",
+    "description": "A Frontend Web Developer builds accessible, responsive interfaces for customer-facing websites and web applications. You will work with JavaScript, React, HTML, and CSS to turn product designs into reliable user experiences across desktop and mobile devices. The role includes integrating APIs, debugging browser issues, reviewing code with Git, and writing maintainable components with attention to performance and accessibility. You will collaborate with designers and backend engineers, test changes before release, and contribute to a consistent design system as you grow your development skills.",
+    "skills": ["JavaScript", "React", "HTML", "CSS", "Git", "responsive design", "accessibility", "REST APIs"]
+  },
+  {
+    "id": "digital-marketing-associate",
+    "title": "Digital Marketing Associate",
+    "description": "A Digital Marketing Associate helps plan and deliver campaigns that grow awareness, engagement, and qualified traffic across digital channels. You will research SEO opportunities, write and edit useful content, schedule social media campaigns, and monitor results in Google Analytics. Working with the marketing team, you will maintain campaign calendars, prepare performance reports, coordinate email and landing-page updates, and use audience insights to suggest improvements. This entry-level position values clear writing, careful organization, curiosity about customer behavior, and a willingness to test and refine marketing ideas.",
+    "skills": ["SEO", "Google Analytics", "social media", "content writing", "email marketing", "keyword research", "campaign reporting", "copywriting"]
+  },
+  {
+    "id": "junior-qa-software-tester",
+    "title": "Junior QA & Software Tester",
+    "description": "A Junior QA & Software Tester helps ensure web and mobile products work as intended before they reach users. You will review requirements, create and execute test cases, reproduce defects, and record clear steps and evidence in a bug-tracking workflow. The role covers exploratory testing, regression testing, and basic API checks while partnering with developers and product teammates to verify fixes. You will learn how to assess usability, compatibility, and edge cases, maintain organized test documentation, and gradually contribute simple automated checks using the team's tools.",
+    "skills": ["manual testing", "test cases", "bug tracking", "regression testing", "API testing", "attention to detail", "documentation", "automation testing"]
+  },
+  {
+    "id": "associate-product-manager",
+    "title": "Associate Product Manager",
+    "description": "An Associate Product Manager helps a product team understand user needs and deliver useful improvements. You will gather feedback, review product metrics, document requirements, and translate research into clear user stories and acceptance criteria. Working with design, engineering, and support teams, you will help prioritize a roadmap, coordinate delivery milestones, and communicate progress to stakeholders. This early-career role develops practical product judgment through customer interviews, market research, and experiment reviews, while requiring strong organization, analytical thinking, and concise communication.",
+    "skills": ["product management", "user research", "roadmapping", "user stories", "analytics", "prioritization", "stakeholder communication", "Agile"]
+  },
+  {
+    "id": "junior-backend-developer",
+    "title": "Junior Backend Developer",
+    "description": "A Junior Backend Developer contributes to the server-side services that power reliable web applications. You will use Python to implement API endpoints, validate incoming data, and connect application logic to relational databases with SQL. The role includes writing unit tests, investigating logs, documenting service behavior, and collaborating with frontend developers through well-defined REST APIs. You will use Git and code review to ship incremental improvements, learn secure development practices, and help monitor performance and reliability under guidance from experienced engineers.",
+    "skills": ["Python", "SQL", "REST APIs", "FastAPI", "Git", "unit testing", "database design", "debugging"]
+  },
+  {
+    "id": "it-support-specialist",
+    "title": "IT Support Specialist",
+    "description": "An IT Support Specialist provides friendly, dependable technical assistance to employees and helps keep workplace systems running smoothly. You will troubleshoot laptop, software, account, and network issues, resolve common requests, and escalate complex incidents with useful diagnostic notes. The position involves setting up devices, managing user access, following security procedures, and maintaining an accurate knowledge base and ticket queue. You will communicate solutions clearly to people with different levels of technical experience and build hands-on familiarity with Windows, Microsoft 365, networking fundamentals, and service desk practices.",
+    "skills": ["troubleshooting", "Windows", "Microsoft 365", "networking", "ticketing systems", "user support", "Active Directory", "documentation"]
+  },
+  {
+    "id": "business-operations-analyst",
+    "title": "Business Operations Analyst",
+    "description": "A Business Operations Analyst helps teams improve the processes and performance measures that support day-to-day operations. You will gather requirements from business partners, analyze operational data in Excel and SQL, and create dashboards that make trends and bottlenecks visible. The role includes documenting workflows, checking data accuracy, preparing concise reports, and coordinating with teams to evaluate process improvements. This entry-level position suits a methodical problem-solver who can organize competing requests, communicate findings clearly, and turn analysis into practical recommendations for business stakeholders.",
+    "skills": ["Excel", "SQL", "process improvement", "business analysis", "data analysis", "dashboards", "requirements gathering", "reporting"]
+  }
+]

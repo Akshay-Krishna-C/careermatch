@@ -1,0 +1,14 @@
+{
+  "data_analyst": {
+    "name": "Maya Chen",
+    "resume_text": "Recent Information Systems graduate with hands-on experience using SQL, Python, pandas, and Excel to answer business questions. Cleaned and joined 40,000 retail transaction records in pandas, documented data quality checks, and used statistical analysis to compare repeat-purchase behavior. Built an Excel dashboard with pivot tables and charts for a student consulting project, presenting findings and recommendations to a campus nonprofit. Completed coursework in probability, database systems, and data visualization; known for careful documentation and clear communication."
+  },
+  "frontend_dev": {
+    "name": "Jordan Patel",
+    "resume_text": "Computer Science student focused on frontend web development with JavaScript, React, HTML, and CSS. Built a responsive event-discovery web app with reusable React components, mobile-first layouts, accessible forms, and API-powered search. Created a personal portfolio and an interactive study planner, using Git branches and pull requests to manage changes with a four-person student team. Enjoys translating design mockups into polished interfaces, debugging browser behavior, and testing layouts across screen sizes."
+  },
+  "digital_marketing": {
+    "name": "Sofia Rivera",
+    "resume_text": "Marketing graduate with practical experience in SEO, Google Analytics, social media campaigns, and content writing. Planned a semester-long campaign for a local food cooperative, researching keywords, writing blog and email copy, and scheduling posts across Instagram and LinkedIn. Used Google Analytics to review landing-page traffic and campaign engagement, then summarized results and recommended content changes. Strong editorial skills, collaborative project coordination, and an interest in using audience insights to create useful digital experiences."
+  }
+}

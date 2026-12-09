@@ -1,0 +1,14 @@
+# Python virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local database (auto-generated on startup)
+*.db
+*.sqlite3
+
+# Node / Vite dependencies & build output
+node_modules/
+frontend/dist/
+.env

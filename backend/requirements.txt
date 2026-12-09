@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+scikit-learn
+pypdf
+passlib[bcrypt]
+python-multipart
